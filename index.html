@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4-Slot Image List</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #f4f4f6;
+      padding: 2rem;
+    }
+
+    /* 4-Column Responsive Grid */
+    .image-list {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+      list-style: none;
+    }
+
+    /* Individual Slot Card */
+    .image-slot {
+      background: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      transition: transform 0.2s ease;
+    }
+
+    .image-slot:hover {
+      transform: translateY(-4px);
+    }
+
+    .image-slot img {
+      width: 100%;
+      aspect-ratio: 4 / 3; /* Keeps all images uniform */
+      object-fit: cover;   /* Prevents stretching/distortion */
+      display: block;
+    }
+
+    .slot-caption {
+      padding: 1rem;
+    }
+
+    .slot-caption h3 {
+      font-size: 1.1rem;
+      color: #222;
+      margin-bottom: 0.25rem;
+    }
+
+    .slot-caption p {
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    /* Tablet: 2 columns */
+    @media (max-width: 900px) {
+      .image-list {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Mobile: 1 column */
+    @media (max-width: 500px) {
+      .image-list {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <ul class="image-list">
+    <!-- Slot 1 -->
+    <li class="image-slot">
+      <img src="https://via.placeholder.com/400x300" alt="Description of image 1">
+      <div class="slot-caption">
+        <h3>Slot 1 Title</h3>
+        <p>Short description for the first image.</p>
+      </div>
+    </li>
+
+    <!-- Slot 2 -->
+    <li class="image-slot">
+      <img src="https://via.placeholder.com/400x300" alt="Description of image 2">
+      <div class="slot-caption">
+        <h3>Slot 2 Title</h3>
+        <p>Short description for the second image.</p>
+      </div>
+    </li>
+
+    <!-- Slot 3 -->
+    <li class="image-slot">
+      <img src="https://via.placeholder.com/400x300" alt="Description of image 3">
+      <div class="slot-caption">
+        <h3>Slot 3 Title</h3>
+        <p>Short description for the third image.</p>
+      </div>
+    </li>
+
+    <!-- Slot 4 -->
+    <li class="image-slot">
+      <img src="https://via.placeholder.com/400x300" alt="Description of image 4">
+      <div class="slot-caption">
+        <h3>Slot 4 Title</h3>
+        <p>Short description for the fourth image.</p>
+      </div>
+    </li>
+  </ul>
+
+</body>
+</html>
